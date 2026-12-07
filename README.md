@@ -115,10 +115,4 @@ The notebook reads the dataset from `../data/sales_analysis_data.csv`, so run it
 
 Python · pandas · NumPy · matplotlib · seaborn · scikit-learn · Jupyter
 
-## 📄 Attribution
 
-The dataset and the baseline project structure are adapted from a publicly available sales-analysis tutorial by Rishabh Mishra. This version extends the original with a consolidated KPI summary, contribution-percentage analysis, refined and labelled visualizations, a Frequency–Monetary customer segmentation, a market-basket analysis, a high-value-order prediction model, and an expanded data-grounded conclusion.
-
-## 📝 License
-
-Released under the MIT License — see [LICENSE](LICENSE).
